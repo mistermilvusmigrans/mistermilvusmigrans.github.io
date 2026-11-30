@@ -32,4 +32,4 @@ To strip away the scaffolding of conditions and conditional hope, and see what r
 
 Besides, such thoughts aren't entirely foreign to me.
 
-As for the person on the ledge, I honestly have no idea what I'd say. But I'd reach out. Offer to listen. Possibly offer some weak assurance or poor advice. I don't now. Let's hope, for their sake, that I don't find out. But I have found out that I want to live anyway. Maybe they do too.
+As for the person on the ledge, I honestly have no idea what I'd say. But I'd reach out. Offer to listen. Possibly offer some weak assurance or poor advice. I don't now. Let's hope, for their sake, that I don't find out. But I have found out that I want to live anyway. Maybe they do too. But in a sense, I get it. The world sucks. Life often does too. And not just for the impoverished or disaster-struck; suffering seems built into our bones, almost. I'm not saying all this is worth living for. I'm just saying I intend to live, "worth" be damned.
