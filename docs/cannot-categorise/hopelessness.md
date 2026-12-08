@@ -20,11 +20,11 @@ Hopelessness. Despair. Rage. Rancour.
 
 And then...
 
-I want to live. No, I live, and intend to. Because the world is. Because I am. It has no purpose. It is purpose. It is nothing to anyone, and everything to someone, to me, to those I value and who value me, to the things I touch, shape, reshape. Because the truth is, I am not hopeless. I have tremendous hope. I have hope that I'll wake up tomorrow, that my loved ones will, that the world will be a place I can make a life. Potential is the fuel of a volitional life, and I see tonnes of potential. The scale is much closer to the details, though.
+I live. Because the world is. Because I am. It has no purpose. It is purpose, technically - this technicality, however, does not make it worth anything in and of itself. But while it is nothing to anyone, it is everything to someone, to me, to those I value and who value me, to the things I touch, shape, reshape. Because the truth is, I am not hopeless. I have tremendous hope. I have hope that I'll wake up tomorrow, that my loved ones will, that the world will be a place I can make a life. Potential is the fuel of a volitional life, and I see tonnes of potential. The scale is much closer to the details, though.
 
 ---
 
-Now, the truth is, a lot of what I mentioned is, technically, modifiable, at least to an extent. My habits, of course. My career, to an extent, though it is a more complicated domain, arguably. The anthrosphere, especially culture, norms, ideas, institutions... I mean, changing them is a struggle that may take lifetimes, but it can and has happened. And I don't really want humanity to go extinct. The thought doesn't keep me up at night by any means, but I don't WANT it. Besides, humans can be very helpful. Invaluable, even. Sure, dangerous, annoying, aggravating... but also adorable, admirable... sometimes all this in one person, which is the most infuriating thing of all.
+Now, the truth is, a lot of what I mentioned is, technically, modifiable, at least to an extent. My habits, of course. My career, to an extent, though it is a more complicated domain, arguably. The anthrosphere, especially culture, norms, ideas, institutions... I mean, changing them is a struggle that may take lifetimes, and efforts across lifetimes may never take root or be uprooted, but... it can and has happened. And I don't really want humanity to go extinct. The thought doesn't keep me up at night by any means, but I don't WANT it. Besides, humans can be very helpful. Invaluable, even. Sure, dangerous, annoying, aggravating... but also adorable, admirable.
 
 Then why did I go over all this?
 
@@ -32,4 +32,6 @@ To strip away the scaffolding of conditions and conditional hope, and see what r
 
 Besides, such thoughts aren't entirely foreign to me.
 
-As for the person on the ledge, I honestly have no idea what I'd say. But I'd reach out. Offer to listen. Possibly offer some weak assurance or poor advice. I don't now. Let's hope, for their sake, that I don't find out. But I have found out that I intend to live anyway. Maybe they do too. But in a sense, I get it. The world sucks. Life often does too. And not just for the impoverished or disaster-struck; suffering seems built into our bones, almost. I'm not saying all this is worth living for. I'm just saying I intend to live, "worth" be damned.
+As for the person on the ledge, I honestly have no idea what I'd say. Let's hope, for their sake, that I don't find out. But I have found out that I intend to live anyway. Maybe they do too, deep down. Or maybe not. That being said, the world sucks. Life often does too. And not just for the impoverished or disaster-struck; suffering seems built into our bones, almost. I'm not saying all this is worth living for. Life is meaningless - sometimes, I feel it's a big, pointless performance, a game that is often far from fun. Nonetheless, I intend to live, not because life is worth living, but because I can and I will.
+
+That's it, I think.
