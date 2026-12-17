@@ -13,3 +13,4 @@ Carries over from [Philosophy V3](../philosophy-v3/). Adds spice and drama.
 - [Staking My Claim On My Life](./staking-my-claim-on-my-life.md)
 - [Hopelessness](./hopelessness.md)
 - [Worry](./worry.md)
+- [Pause](./pause.md)
