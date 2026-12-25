@@ -19,3 +19,4 @@ Philosophy V3 carries over the metaphysics and epistemology from [Philosophy V1]
 - [Ritual](./ritual.md)
 - [Magic](./magic.md)
 - [Never Worship The Gods](./never-worship-the-gods.md)
+- [The Free Will Debate](./the-free-will-debate.md)
