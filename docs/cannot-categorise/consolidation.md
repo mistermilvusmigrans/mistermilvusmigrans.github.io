@@ -20,4 +20,3 @@ In this view, even a stranger or another life-form can have value to me at diffe
 
 1. Instrumentally (aiding my purposes)
 2. Constitutively (part of the shape of my life)
-
